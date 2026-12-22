@@ -1,0 +1,123 @@
+{
+  "id": "test_v4_upgrade",
+  "topic": "Walking intensity and the talk test",
+  "targetSeconds": 75,
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "source": {
+    "title": "How to Measure Physical Activity Intensity",
+    "publisher": "CDC",
+    "url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+    "scope": "Relative effort varies by fitness. Conversation with difficulty singing suggests moderate effort. Only a few words before pausing for breath suggests vigorous effort. These are general cues."
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4,
+      "voiceover": "Could you sing on your walk? What about just talking?",
+      "visual": "Open mid-stride on a side-view adult. A sound wave becomes a musical note. Bring in the first words within a beat. No title card."
+    },
+    {
+      "start": 4,
+      "end": 9,
+      "voiceover": "That difference can tell you how hard you’re working, even without a fitness watch.",
+      "visual": "The same walker continues. A watch outline fades as the speech bubble becomes the focus."
+    },
+    {
+      "start": 9,
+      "end": 15,
+      "voiceover": "If conversation feels comfortable but singing feels difficult, you’re probably walking at a moderate intensity.",
+      "visual": "Keep the bubble. Dim the note on “singing.” Reveal MODERATE under the bubble, then hold. Let this answer land."
+    },
+    {
+      "start": 15,
+      "end": 21,
+      "voiceover": "Imagine two friends walking side by side. Same path, same speed. They’re even keeping their steps in time.",
+      "visual": "Widen to two adults on one ticked baseline. Match forward velocity and footfall phase. No numerical pace."
+    },
+    {
+      "start": 21,
+      "end": 27,
+      "voiceover": "One friend is telling a whole story. The other keeps pausing after a few words to take a breath.",
+      "visual": "Full speech wave on the left. Short groups with clear gaps on the right. Keep both bodies walking."
+    },
+    {
+      "start": 27,
+      "end": 33,
+      "voiceover": "How can the very same walk feel so different? Think about what that pace asks of each person.",
+      "visual": "Lock the ground motion. Frame the two different speech rhythms above the two walkers."
+    },
+    {
+      "start": 33,
+      "end": 39,
+      "voiceover": "Fitness matters. A pace that feels moderate to one person can feel vigorous to someone else.",
+      "visual": "Use the same scale for both. Emphasize “can.” Labels describe possible effort, never assign a diagnosis to either body."
+    },
+    {
+      "start": 39,
+      "end": 45,
+      "voiceover": "Listen to the pauses. Just a few words before you need a breath? That suggests vigorous effort.",
+      "visual": "Push in on the interrupted waveform. Briefly pause the voice at a natural phrase break. Reveal VIGOROUS."
+    },
+    {
+      "start": 45,
+      "end": 51,
+      "voiceover": "That’s the talk test the CDC describes. It’s a rough guide. You can use it without knowing your speed.",
+      "visual": "Reassemble both speech patterns with clear text cues. Add a compact source label. Avoid a fake instrument."
+    },
+    {
+      "start": 51,
+      "end": 57,
+      "voiceover": "On your next comfortable walk, find a clear stretch and say something you’d say to a friend.",
+      "visual": "One walker returns on an uncluttered path, eyes forward. Bring in a short speech bubble."
+    },
+    {
+      "start": 57,
+      "end": 62,
+      "voiceover": "Try this. “I think we’ve got time to walk around the park.”",
+      "visual": "Keep the walker moving. Pace the words to one relaxed delivery, then leave a brief gap."
+    },
+    {
+      "start": 62,
+      "end": 68,
+      "voiceover": "Did the words flow, or did you need several pauses? There’s no need to push harder to find out.",
+      "visual": "Two speech traces replay. Label continuous and broken speech with words and shape as well as color."
+    },
+    {
+      "start": 68,
+      "end": 72,
+      "voiceover": "For moderate effort, remember this. Conversation feels possible. Singing feels difficult.",
+      "visual": "Return to the opening note beside the bubble. Hold the contrast long enough to read."
+    },
+    {
+      "start": 72,
+      "end": 75,
+      "voiceover": "Where does talking get harder on your route?",
+      "visual": "Match the opening stride phase. The last question doubles as the only CTA."
+    }
+  ],
+  "thumbnail": {
+    "line1": "ON YOUR WALK",
+    "line2": "CAN YOU SING?",
+    "line3": "CHECK YOUR PACE",
+    "pose": "mid-stride adult in profile, clear chest and jaw",
+    "muscles": [
+      "calves",
+      "quadriceps"
+    ],
+    "prop": "one large speech bubble with a musical note"
+  },
+  "thumbnailB": {
+    "line1": "ON YOUR WALK",
+    "line2": "CAN YOU CHAT?",
+    "line3": "CHECK YOUR PACE"
+  },
+  "social": {
+    "facebook_title": "Can you chat on your walk? Try the talk test",
+    "facebook_caption": "Two friends can walk at the same speed and feel very different levels of effort.\n\nIf you can carry on a conversation but singing feels difficult, you’re probably working at moderate intensity. Needing a breath after just a few words can signal vigorous effort. It’s a rough guide.\n\nWhere does talking get harder on your usual route?\n\n#Walking #TalkTest #WalkingTips #EverydayFitness",
+    "youtube_title": "How Fast Should You Walk? Try the Talk Test Without a Watch",
+    "youtube_description": "How hard is your usual walk? Compare two friends at the same pace, hear a sample sentence and learn how the talk test helps you estimate exercise intensity.\n\nBeing able to talk while singing feels difficult generally suggests moderate effort. Pausing for breath after a few words can suggest vigorous effort. Stay within a comfortable range. This is a general guide to effort, not a medical test.\n\nSource — CDC, How to Measure Physical Activity Intensity\nhttps://www.cdc.gov/physical-activity-basics/measuring/index.html\n\n#Walking #TalkTest #ExerciseIntensity",
+    "youtube_tags": "walking talk test, walking pace, how fast should I walk, brisk walking, moderate intensity, vigorous intensity, exercise intensity, walking for fitness, walking without a watch, talk test explained, walking tips"
+  }
+}
